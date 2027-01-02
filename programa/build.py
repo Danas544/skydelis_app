@@ -68,7 +68,7 @@ def car(letters):
 def repo(folder):
     """adds the package to the folder of our own Homebrew repository and checks it"""
     tool = os.path.join(folder, "repo-tool.py")
-    subprocess.check_call([sys.executable, tool, "add", folder, package(), "--version", CONF["VersionName"], "--author", "Danas544", "--ihu", "3.2",
+    subprocess.check_call([sys.executable, tool, "add", folder, package(), "--version", CONF["VersionName"], "--author", "Danas544", "--ihu", "3.0,3.1,3.2",
                            "--summary", "Savo vaizdas už vairo, kol automobilis stovi: laikrodis su saulės eiga, sąnaudos, pigiausias kuras, tepalai ir terminai."])
     subprocess.check_call([sys.executable, tool, "check", folder])
 

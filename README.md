@@ -15,7 +15,7 @@ Nuotrauka iš kompiuterio, skaičiai bandomieji.
 
 ## Įdiegimas
 
-Skirta IHU 3.2, diegiama per [Homebrew](https://github.com/aaayd/SPAppstore): **Repositories → Add repository**, įrašyk `Danas544/volvo-apps`, sąraše pasirink **Skydelis**.
+Skirta IHU 3.0, 3.1 ir 3.2 su 12,3 colio prietaisų skydeliu (su 3.0 ir 3.1 automobilyje dar nebandyta), diegiama per [Homebrew](https://github.com/aaayd/SPAppstore): **Repositories → Add repository**, įrašyk `Danas544/volvo-apps`, sąraše pasirink **Skydelis**.
 
 ## Kodas
 
